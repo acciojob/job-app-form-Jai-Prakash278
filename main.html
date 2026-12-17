@@ -1,14 +1,4 @@
-<!DOCTYPE html>
 
-<html>
-
-<head>
-	<link rel="stylesheet" href="styles.css">
-</head>
-
-<body>
-	<!-- the entire body must be written by student -->
-	
 <!DOCTYPE html>
 <html>
 <head>
@@ -21,6 +11,7 @@
 
     <form method="POST">
 
+        <!-- Name -->
         <label for="name">Name:</label>
         <input
             type="text"
@@ -30,6 +21,7 @@
         >
         <br><br>
 
+        <!-- Email -->
         <label for="email">Email:</label>
         <input
             type="email"
@@ -39,26 +31,29 @@
         >
         <br><br>
 
-        <label>Gender:</label>		
-		<input
-		    type="radio"
-		    id="gender_m"
-		    name="gender"
-		    value="Male"
-		    required
-		>
-		<label for="gender_m">Male</label>
-		
-		<input
-		    type="radio"
-		    id="gender_f"
-		    name="gender"
-		    value="Female"
-		    required
-		>
-		<label for="gender_f">Female</label>
-		<br><br>
+        <!-- Gender -->
+        <label>Gender:</label>
 
+        <input
+            type="radio"
+            id="gender_m"
+            name="gender"
+            value="Male"
+            required
+        >
+        <label for="gender_m">Male</label>
+
+        <input
+            type="radio"
+            id="gender_f"
+            name="gender"
+            value="Female"
+            required
+        >
+        <label for="gender_f">Female</label>
+        <br><br>
+
+        <!-- Laptop Brands -->
         <label for="laptop">Laptop Brands:</label>
         <select id="laptop" name="laptop">
             <option value="">Select a laptop brand</option>
@@ -68,6 +63,7 @@
         </select>
         <br><br>
 
+        <!-- Age -->
         <label for="age">Age:</label>
         <input
             type="number"
@@ -77,6 +73,7 @@
         >
         <br><br>
 
+        <!-- Date of Birth -->
         <label for="dob">Date of Birth:</label>
         <input
             type="date"
@@ -86,6 +83,7 @@
         >
         <br><br>
 
+        <!-- Password -->
         <label for="password">Password:</label>
         <input
             type="password"
@@ -95,25 +93,20 @@
         >
         <br><br>
 
+        <!-- Portfolio URL -->
         <label for="portfolio">Portfolio URL:</label>
         <input
             type="url"
             id="portfolio"
             name="portfolio"
+            required
         >
         <br><br>
 
+        <!-- Submit Button -->
         <button type="submit">Submit</button>
 
     </form>
 
 </body>
-</html>
-
-	
-    <script type="text/javascript" src="./script.js">
-</script>
-
-</body>
-
 </html>
